@@ -44,7 +44,7 @@ src/lib/deck.ts          # shuffle / draw
 
 ## Reading flow (mental model)
 
-1. Setup: spread (registry id via `?spread=`), topic, depth (`quick|standard|deep`), optional question  
+1. Setup: spread (registry id via `?spread=`), topic, depth (`quick|standard|deep`)  
 2. Deck: shuffle → user picks face-down cards into slots → flip  
 3. Reading: `buildReading()` → structured UI + rule-based follow-up session  
 
@@ -101,6 +101,7 @@ npx vercel deploy --prod --yes
 Append newest entries at the **top** of this list (newest first).  
 Format: `- YYYY-MM-DD — <one line: what changed + key paths>`
 
+- 2026-12-08 — Refreshed README + GitHub repo description/homepage to match Celestial Cat Tarot 72-card product.
 - 2026-11-06 — Removed optional question input from reading setup (`PetTarotApp.tsx`); readings use topic + spread only.
 - 2026-11-06 — Clarified readings: less meta/jargon, one meaning+tip per card, shorter overview/narrative/guidance (`src/lib/reader/*`, `ReadingInterpretation.tsx`).
 - 2026-11-05 — Added `PROJECT_CONTEXT.md` + `.cursor/rules/project-context.mdc` so agents read/update project context instead of full-repo rediscovery.
